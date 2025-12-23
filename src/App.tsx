@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { getMessages, sendMessage } from './api/messages';
 import { Message } from './types/Message';
 
-const AUTHOR = 'Student';
+const AUTHOR = 'Alikhan';
 
 const App = () => {
   const [messages, setMessages] = useState<Message[]>([]);
